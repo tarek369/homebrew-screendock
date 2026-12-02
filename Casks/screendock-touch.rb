@@ -4,7 +4,7 @@ cask "screendock-touch" do
 
   url "https://screendock.cressu.com/mac/ScreenDock-Touch-#{version}.zip"
   name "ScreenDock Touch"
-  desc "Control a mirrored Mac by touch from an Android tablet running ScreenDock"
+  desc "Touch control for a screen mirrored to a ScreenDock tablet"
   homepage "https://screendock.cressu.com/mac/"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "screendock-touch" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "ScreenDock Touch.app"
 
